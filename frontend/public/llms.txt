@@ -17,9 +17,9 @@ O Fiscaliza é um site estático: nenhum servidor responde a pedidos em tempo re
 ## Dados e fontes
 
 - [Metodologia e fontes](https://fiscaliza.pt/metodologia): de onde vêm os dados, como se calcula cada número, as licenças e as lacunas conhecidas da fonte.
-- [Descarregar dados](https://fiscaliza.pt/dados): os dados do Fiscaliza em Parquet e CSV, com o manifest.json e a licença, na release do parlamento-aberto. Os conjuntos do registo de interesses dos deputados da XVI e da XVII vêm da Entidade para a Transparência (EpT) e têm regras próprias.
+- [Descarregar dados](https://fiscaliza.pt/dados): os dados do Fiscaliza em Parquet e CSV, com o manifest.json e a licença, na release do parlamento-aberto. O registo de interesses da release atual cobre só a XI à XV Legislatura e vem da AR. Os dados da Entidade para a Transparência (EpT), da XVI e da XVII, ainda não estão publicados.
 - [parlamento-aberto](https://github.com/rfsbraz/parlamento-aberto): repositório público que descarrega os ficheiros de dados abertos da AR, os normaliza e publica em cada release as tabelas que o Fiscaliza usa.
-- [Licença dos dados](https://github.com/rfsbraz/parlamento-aberto/blob/main/LICENSE-DATA): cada tipo de dados tem regras próprias. Os dados da AR são reutilizados nos termos da AR, com a fonte e a data de atualização. As tabelas construídas pelo parlamento-aberto estão sob CC BY 4.0 na parte que é trabalho do repositório. Os dados da EpT ficam fora da CC BY e pedem a EpT como fonte. Os lugares por lista e círculo vêm da CNE e da SGMAI.
+- [Licença dos dados](https://github.com/rfsbraz/parlamento-aberto/blob/main/LICENSE-DATA): cada tipo de dados tem regras próprias. Os dados da AR são reutilizados nos termos da AR, com a fonte e a data de atualização. As tabelas construídas pelo parlamento-aberto estão sob CC BY 4.0 na parte que é trabalho do repositório. Os dados da EpT, quando forem publicados, ficam fora da CC BY e pedem a EpT como fonte. Os lugares por lista e círculo vêm da CNE (1979 a 2005) e da SGMAI (2009 a 2025). Os deputados eleitos por lista de 1979 a 1991 vêm das relações publicadas no Diário da República, nas cópias da CNE.
 
 ## Optional
 
