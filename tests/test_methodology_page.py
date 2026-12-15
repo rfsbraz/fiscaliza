@@ -146,3 +146,17 @@ def test_sources_are_the_ar_plus_cne_sgmai_as_the_pinned_release_ships_them():
     # The coalition page says where its seat counts come from.
     coalitions = text.split("## Eleitos, em exercício e mandatos suspensos\n", 1)[1].split("\n## ", 1)[0]
     assert "CNE e da SGMAI" in coalitions
+
+
+def test_every_attribution_credits_the_same_election_sources():
+    # #296: the methodology citation, the footer, the /dados licence box and the README agree.
+    election = "Fonte: CNE (1979 a 2005) e SGMAI (2009 a 2025), resultados das eleições para a Assembleia da República."
+    elected = "Fonte: CNE, relação dos deputados eleitos publicada no Diário da República."
+    assert election in CONTENT.read_text() and elected in CONTENT.read_text()
+    sources = (SRC / "content" / "sources.js").read_text()
+    assert election in sources and elected in sources
+    for name in ("DataAttribution.jsx", "Dados.jsx"):
+        assert "content/sources" in (SRC / "components" / name).read_text(), name
+    readme = (ROOT / "README.md").read_text().split("## Licença", 1)[1]
+    for credit in ("CNE (1979 a 2005)", "SGMAI (2009 a 2025)", "Diário da República"):
+        assert credit in readme, credit

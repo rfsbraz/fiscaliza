@@ -4,6 +4,7 @@ import { apiFetch } from '../config/api';
 import { formatDate } from '../utils/format';
 import { tokens } from '../styles/tokens';
 import { LoadingSpinner } from './common';
+import { ELECTED_CREDIT, ELECTION_CREDIT } from '../content/sources';
 
 /**
  * /dados (#186): the files of the live parlamento-aberto release, from dados.json (the release's
@@ -199,6 +200,7 @@ export const DadosView = ({ dados }) => {
             Fonte: Assembleia da República, dados abertos{updated ? `, atualizados a ${updated}` : ''}. Dados
             tratados por parlamento-aberto ({tag}), CC BY 4.0.
           </p>
+          <p style={{ ...p, fontSize: '0.8125rem', color: colors.textPrimary }}>{ELECTION_CREDIT} {ELECTED_CREDIT}</p>
           <p style={{ ...p, fontSize: '0.8125rem', margin: 0, color: colors.textMuted }}>
             Os dados da AR seguem os termos da AR. Todas as regras em{' '}
             <a href={LICENSE_DATA_URL} target="_blank" rel="noopener noreferrer" style={link}>LICENSE-DATA</a>.

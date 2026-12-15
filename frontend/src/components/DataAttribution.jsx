@@ -1,5 +1,6 @@
 import { useHealth } from '../config/health';
 import { formatDate } from '../utils/format';
+import { ELECTED_CREDIT, ELECTION_CREDIT } from '../content/sources';
 
 const AR_TERMS_URL = 'https://www.parlamento.pt/Cidadania/Paginas/DadosAbertos.aspx';
 const REPO_URL = 'https://github.com/rfsbraz/parlamento-aberto';
@@ -49,6 +50,8 @@ export const AttributionView = ({ release }) => {
         </a>
         .
       </p>
+      <p style={{ ...textStyle, fontSize: '0.75rem', color: '#6B6B6B' }}>{ELECTION_CREDIT}</p>
+      <p style={{ ...textStyle, fontSize: '0.75rem', color: '#6B6B6B' }}>{ELECTED_CREDIT}</p>
     </div>
   );
 };

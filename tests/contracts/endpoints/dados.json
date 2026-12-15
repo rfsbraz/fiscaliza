@@ -6,121 +6,121 @@
       "path": "tag",
       "type": "string",
       "nullable": false,
-      "read_at": "frontend/src/components/Dados.jsx:130"
+      "read_at": "frontend/src/components/Dados.jsx:131"
     },
     {
       "path": "publicado",
       "type": "boolean",
       "nullable": false,
-      "read_at": "frontend/src/components/Dados.jsx:131"
+      "read_at": "frontend/src/components/Dados.jsx:132"
     },
     {
       "path": "source_updated",
       "type": "scalar",
       "nullable": true,
-      "read_at": "frontend/src/components/Dados.jsx:132"
+      "read_at": "frontend/src/components/Dados.jsx:133"
     },
     {
       "path": "release_url",
       "type": "string",
       "nullable": true,
-      "read_at": "frontend/src/components/Dados.jsx:170"
+      "read_at": "frontend/src/components/Dados.jsx:171"
     },
     {
       "path": "manifest",
       "type": "object",
       "nullable": true,
-      "read_at": "frontend/src/components/Dados.jsx:134"
+      "read_at": "frontend/src/components/Dados.jsx:135"
     },
     {
       "path": "manifest.url",
       "type": "string",
       "nullable": true,
-      "read_at": "frontend/src/components/Dados.jsx:180"
+      "read_at": "frontend/src/components/Dados.jsx:181"
     },
     {
       "path": "manifest.bytes",
       "type": "number",
       "nullable": false,
-      "read_at": "frontend/src/components/Dados.jsx:182"
+      "read_at": "frontend/src/components/Dados.jsx:183"
     },
     {
       "path": "total_parquet",
       "type": "number",
       "nullable": false,
-      "read_at": "frontend/src/components/Dados.jsx:160"
+      "read_at": "frontend/src/components/Dados.jsx:161"
     },
     {
       "path": "total_csv",
       "type": "number",
       "nullable": false,
-      "read_at": "frontend/src/components/Dados.jsx:161"
+      "read_at": "frontend/src/components/Dados.jsx:162"
     },
     {
       "path": "conjuntos",
       "type": "array",
       "nullable": false,
-      "read_at": "frontend/src/components/Dados.jsx:133"
+      "read_at": "frontend/src/components/Dados.jsx:134"
     },
     {
       "path": "conjuntos[].nome",
       "type": "string",
       "nullable": false,
-      "read_at": "frontend/src/components/Dados.jsx:216"
+      "read_at": "frontend/src/components/Dados.jsx:218"
     },
     {
       "path": "conjuntos[].linhas",
       "type": "number",
       "nullable": true,
-      "read_at": "frontend/src/components/Dados.jsx:232"
+      "read_at": "frontend/src/components/Dados.jsx:234"
     },
     {
       "path": "conjuntos[].licenca",
       "type": "string",
       "nullable": false,
-      "read_at": "frontend/src/components/Dados.jsx:222"
+      "read_at": "frontend/src/components/Dados.jsx:224"
     },
     {
       "path": "conjuntos[].cc_by",
       "type": "boolean",
       "nullable": false,
-      "read_at": "frontend/src/components/Dados.jsx:220"
+      "read_at": "frontend/src/components/Dados.jsx:222"
     },
     {
       "path": "conjuntos[].parquet",
       "type": "object",
       "nullable": true,
-      "read_at": "frontend/src/components/Dados.jsx:233"
+      "read_at": "frontend/src/components/Dados.jsx:235"
     },
     {
       "path": "conjuntos[].parquet.bytes",
       "type": "number",
       "nullable": false,
-      "read_at": "frontend/src/components/Dados.jsx:113"
+      "read_at": "frontend/src/components/Dados.jsx:114"
     },
     {
       "path": "conjuntos[].parquet.url",
       "type": "string",
       "nullable": true,
-      "read_at": "frontend/src/components/Dados.jsx:114"
+      "read_at": "frontend/src/components/Dados.jsx:115"
     },
     {
       "path": "conjuntos[].csv",
       "type": "object",
       "nullable": true,
-      "read_at": "frontend/src/components/Dados.jsx:234"
+      "read_at": "frontend/src/components/Dados.jsx:236"
     },
     {
       "path": "conjuntos[].csv.bytes",
       "type": "number",
       "nullable": false,
-      "read_at": "frontend/src/components/Dados.jsx:113"
+      "read_at": "frontend/src/components/Dados.jsx:114"
     },
     {
       "path": "conjuntos[].csv.url",
       "type": "string",
       "nullable": true,
-      "read_at": "frontend/src/components/Dados.jsx:114"
+      "read_at": "frontend/src/components/Dados.jsx:115"
     }
   ],
   "dropped": []
