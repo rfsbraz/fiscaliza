@@ -125,3 +125,24 @@ def test_home_decision_cards_are_described():
     assert "não mostramos grupos" in section  # unanimous votes
     assert "projetos de resolução" in section
     assert "iniciativas do Governo" in section and "autoria" in section
+
+
+def test_sources_are_the_ar_plus_cne_sgmai_as_the_pinned_release_ships_them():
+    # #294: LICENSE-DATA of parlamento-aberto, points 3 and 4, and the pinned release: its manifest
+    # marks the EpT data "não publicado" and the interest register covers only XI to XV, from the AR.
+    text = CONTENT.read_text()
+    sources = text.split("## Fontes e licença\n", 1)[1].split("\n## ", 1)[0]
+    assert "Todos os números do Fiscaliza vêm dos dados abertos" not in text
+    assert "Não usamos outras fontes" not in text
+    assert "dados abertos da Assembleia da República (AR)" in sources
+    assert "Comissão Nacional de Eleições (CNE)" in sources
+    assert "Secretaria-Geral do Ministério da Administração Interna (SGMAI)" in sources
+    assert "relações dos deputados eleitos publicadas no Diário da República, nas cópias da CNE" in sources
+    assert "Fonte: CNE (1979 a 2005) e SGMAI (2009 a 2025)" in sources
+    # The EpT data is not in the release yet, and will be outside the CC BY with its own terms.
+    assert "Entidade para a Transparência (EpT)" in sources
+    assert "ainda não está publicado" in sources and "ainda não estão na release de dados publicada" in sources
+    assert "fora da CC BY 4.0" in sources and "LICENSE-DATA" in sources
+    # The coalition page says where its seat counts come from.
+    coalitions = text.split("## Eleitos, em exercício e mandatos suspensos\n", 1)[1].split("\n## ", 1)[0]
+    assert "CNE e da SGMAI" in coalitions

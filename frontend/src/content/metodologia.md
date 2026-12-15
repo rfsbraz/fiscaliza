@@ -4,17 +4,20 @@ Esta página explica de onde vêm os dados do Fiscaliza, como se calcula cada n�
 
 ## Fontes e licença
 
-Todos os números do Fiscaliza vêm dos dados abertos da Assembleia da República (AR). Não usamos outras fontes nem acrescentamos dados à mão.
+A fonte principal do Fiscaliza são os dados abertos da Assembleia da República (AR). Os lugares que cada lista ganhou por círculo, que as páginas das coligações usam, vêm dos resultados eleitorais da Comissão Nacional de Eleições (CNE) e da Secretaria-Geral do Ministério da Administração Interna (SGMAI). O registo de interesses da XI à XV Legislatura vem da AR. O da XVI e da XVII está na Entidade para a Transparência (EpT) e ainda não está publicado. Não acrescentamos dados à mão.
 
 Os dados chegam ao Fiscaliza através do parlamento-aberto, um repositório público que descarrega os ficheiros de dados abertos da AR, os normaliza e publica, em cada versão (release), um conjunto de tabelas prontas a consultar. Os dados são atualizados automaticamente sempre que o parlamento-aberto publica alterações, e só depois de o site passar todos os testes. A data dos dados está indicada no site.
 
 Licenças:
 
 - Os dados da AR são reutilizados nos termos da AR, que permite a reutilização livre desde que se mencione a fonte. Como pede a Lei n.º 26/2016, art. 19.º, n.º 5, indicamos a fonte e a data da última atualização em todas as páginas.
-- As tabelas que o parlamento-aberto constrói estão sob a licença Creative Commons Atribuição 4.0 Internacional (CC BY 4.0), na parte que é trabalho desse repositório. Os dados da AR que contêm continuam sujeitos aos termos da AR.
-- As declarações de interesses publicadas pela Entidade para a Transparência (EpT) não entram nos dados publicados enquanto a EpT não responder sobre a sua reutilização. Por isso o Fiscaliza não as mostra.
+- As tabelas que o parlamento-aberto constrói estão sob a licença Creative Commons Atribuição 4.0 Internacional (CC BY 4.0), na parte que é trabalho desse repositório. Os dados da AR que contêm continuam sujeitos aos termos da AR. Isto não vale para os dados da EpT, abaixo.
+- Os lugares por lista e círculo vêm dos mapas de resultados da CNE (eleições de 1979 a 2005) e dos ficheiros de resultados da SGMAI (2009 a 2025), reutilizados ao abrigo da Lei n.º 26/2016, arts. 19.º e 21.º. Os deputados eleitos por lista de 1979 a 1991 vêm das relações dos deputados eleitos publicadas no Diário da República, nas cópias da CNE. A licença CC BY 4.0 aplica-se à compilação feita pelo parlamento-aberto e não implica aprovação da CNE nem da SGMAI.
+- Os dados da EpT, com o registo de interesses da XVI e da XVII, ainda não estão na release de dados publicada. Quando forem publicados, terão a EpT como fonte, ao abrigo da Lei n.º 52/2019, art. 15.º, n.º 1, e da Lei n.º 26/2016, art. 21.º, n.º 1, e ficarão fora da CC BY 4.0, com as regras do ponto 3 da LICENSE-DATA do parlamento-aberto.
 
 Para citar: Fonte: Assembleia da República, dados abertos, atualizados a {source_updated}. Dados tratados por parlamento-aberto ({tag}), sob CC BY 4.0.
+
+Para os lugares por lista e círculo: Fonte: CNE (1979 a 2005) e SGMAI (2009 a 2025), resultados das eleições para a Assembleia da República. Para os deputados eleitos de 1979 a 1991: Fonte: CNE, relação dos deputados eleitos publicada no Diário da República.
 
 ## Data dos dados
 
@@ -130,7 +133,7 @@ Distinguimos quem foi eleito de quem esteve em funções.
 
 No topo da lista de deputados, "230 em exercício" é o número de deputados com lugar na data dos dados. O segundo número conta todas as pessoas que tiveram lugar em algum momento da legislatura, substitutos incluídos, por isso é maior do que os 230 lugares. A página inicial mostra os mesmos dois números e um terceiro: as pessoas nas listas da legislatura, que inclui quem foi eleito e suspendeu o mandato antes de tomar lugar. É o número de deputados que a lista mostra quando se escolhe a legislatura.
 
-Nas páginas das coligações, o número principal são os deputados eleitos pelas listas da coligação, como no resultado das eleições. Até à VI Legislatura vêm das listas de eleitos publicadas; a partir da VII, dos mandatos que começam no primeiro dia da legislatura, incluindo quem suspendeu o mandato ou renunciou logo nesse dia. Um nome da lista que não conseguimos ligar a um deputado conta na mesma, sem página. Por baixo mostramos quantos deputados dos partidos da coligação, nos círculos onde a lista elegeu, estavam em funções no último dia da legislatura (ou na data dos dados, se a legislatura está em curso). A diferença vem de substituições e de mudanças de grupo.
+Nas páginas das coligações, o número principal são os deputados eleitos pelas listas da coligação, como no resultado das eleições. Os lugares de cada lista por círculo vêm dos resultados eleitorais da CNE e da SGMAI. Até à VI Legislatura vêm das listas de eleitos publicadas; a partir da VII, dos mandatos que começam no primeiro dia da legislatura, incluindo quem suspendeu o mandato ou renunciou logo nesse dia. Um nome da lista que não conseguimos ligar a um deputado conta na mesma, sem página. Por baixo mostramos quantos deputados dos partidos da coligação, nos círculos onde a lista elegeu, estavam em funções no último dia da legislatura (ou na data dos dados, se a legislatura está em curso). A diferença vem de substituições e de mudanças de grupo.
 
 ## I Legislatura: I-A e I-B
 
