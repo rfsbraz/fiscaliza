@@ -125,3 +125,23 @@ def test_home_decision_cards_are_described():
     assert "não mostramos grupos" in section  # unanimous votes
     assert "projetos de resolução" in section
     assert "iniciativas do Governo" in section and "autoria" in section
+
+
+def test_sources_are_the_ar_plus_cne_sgmai_and_ept_as_the_data_licence_says():
+    # #294: LICENSE-DATA of parlamento-aberto, points 3 and 4. The page must not say the AR is the only source.
+    text = CONTENT.read_text()
+    sources = text.split("## Fontes e licença\n", 1)[1].split("\n## ", 1)[0]
+    assert "Todos os números do Fiscaliza vêm dos dados abertos" not in text
+    assert "Não usamos outras fontes" not in text
+    assert "dados abertos da Assembleia da República (AR)" in sources
+    assert "Comissão Nacional de Eleições (CNE)" in sources
+    assert "Secretaria-Geral do Ministério da Administração Interna (SGMAI)" in sources
+    assert "Entidade para a Transparência (EpT)" in sources
+    # The EpT data is outside the CC BY and has its own terms.
+    assert "não estão sob a CC BY 4.0" in sources and "LICENSE-DATA" in sources
+    assert "Fonte: Entidade para a Transparência (EpT), registo de interesses." in sources
+    # The coalition page says where its seat counts come from.
+    coalitions = text.split("## Eleitos, em exercício e mandatos suspensos\n", 1)[1].split("\n## ", 1)[0]
+    assert "CNE e da SGMAI" in coalitions
+    # The EpT data is no longer described as not republished.
+    assert "ainda não são republicados" not in text and "aguardam autorização" not in text

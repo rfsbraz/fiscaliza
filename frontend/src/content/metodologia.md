@@ -4,17 +4,22 @@ Esta página explica de onde vêm os dados do Fiscaliza, como se calcula cada n�
 
 ## Fontes e licença
 
-Todos os números do Fiscaliza vêm dos dados abertos da Assembleia da República (AR). Não usamos outras fontes nem acrescentamos dados à mão.
+A fonte principal do Fiscaliza são os dados abertos da Assembleia da República (AR). Os lugares que cada lista ganhou por círculo, que as páginas das coligações usam, vêm dos resultados eleitorais da Comissão Nacional de Eleições (CNE) e da Secretaria-Geral do Ministério da Administração Interna (SGMAI). O registo de interesses dos deputados da XVI e da XVII vem da Entidade para a Transparência (EpT). Não acrescentamos dados à mão.
 
 Os dados chegam ao Fiscaliza através do parlamento-aberto, um repositório público que descarrega os ficheiros de dados abertos da AR, os normaliza e publica, em cada versão (release), um conjunto de tabelas prontas a consultar. Os dados são atualizados automaticamente sempre que o parlamento-aberto publica alterações, e só depois de o site passar todos os testes. A data dos dados está indicada no site.
 
 Licenças:
 
 - Os dados da AR são reutilizados nos termos da AR, que permite a reutilização livre desde que se mencione a fonte. Como pede a Lei n.º 26/2016, art. 19.º, n.º 5, indicamos a fonte e a data da última atualização em todas as páginas.
-- As tabelas que o parlamento-aberto constrói estão sob a licença Creative Commons Atribuição 4.0 Internacional (CC BY 4.0), na parte que é trabalho desse repositório. Os dados da AR que contêm continuam sujeitos aos termos da AR.
-- As declarações de interesses publicadas pela Entidade para a Transparência (EpT) não entram nos dados publicados enquanto a EpT não responder sobre a sua reutilização. Por isso o Fiscaliza não as mostra.
+- As tabelas que o parlamento-aberto constrói estão sob a licença Creative Commons Atribuição 4.0 Internacional (CC BY 4.0), na parte que é trabalho desse repositório. Os dados da AR que contêm continuam sujeitos aos termos da AR. Isto não vale para os dados da EpT, abaixo.
+- Os lugares por lista e círculo vêm dos mapas de resultados da CNE (eleições de 1979 a 2005) e dos ficheiros de resultados da SGMAI (2009 a 2025), reutilizados ao abrigo da Lei n.º 26/2016, arts. 19.º e 21.º. Os deputados eleitos por lista de 1979 a 1991 vêm das relações publicadas no Diário da República, nas cópias da CNE. A licença CC BY 4.0 aplica-se à compilação feita pelo parlamento-aberto e não implica aprovação da CNE nem da SGMAI.
+- Os elementos públicos do registo de interesses dos deputados da XVI e da XVII vêm da EpT e são republicados com a EpT como fonte, ao abrigo da Lei n.º 52/2019, art. 15.º, n.º 1, e da Lei n.º 26/2016, art. 21.º, n.º 1. Fica excluído o NIF dos titulares. Estes dados e tudo o que deriva deles não estão sob a CC BY 4.0 e têm regras próprias, no ponto 3 da LICENSE-DATA do parlamento-aberto. Estão nos ficheiros da página Descarregar dados, mas as páginas dos deputados ainda não mostram as declarações da XVI e da XVII.
 
 Para citar: Fonte: Assembleia da República, dados abertos, atualizados a {source_updated}. Dados tratados por parlamento-aberto ({tag}), sob CC BY 4.0.
+
+Para os lugares por lista e círculo: Fonte: CNE (1979 a 2005) e SGMAI (2009 a 2025), resultados das eleições para a Assembleia da República.
+
+Para o registo de interesses da XVI e da XVII: Fonte: Entidade para a Transparência (EpT), registo de interesses.
 
 ## Data dos dados
 
@@ -111,7 +116,7 @@ Os dados abertos da AR só têm declarações de interesses da XI à XV Legislat
 
 Por isso, quando os dados não têm a declaração de um deputado, não concluímos nada. Dizemos que os dados abertos do Parlamento não incluem a declaração, e que isso não significa que não tenha sido entregue. Para legislaturas anteriores à XI, dizemos que os dados abertos não cobrem esse período. O registo de interesses pode ser consultado no site do Parlamento e no site da Entidade para a Transparência.
 
-Desde a XVI Legislatura, as declarações são entregues à Entidade para a Transparência. Os dados da EpT ainda não são republicados, enquanto a EpT não responder sobre a sua reutilização.
+Desde a XVI Legislatura, as declarações são entregues à Entidade para a Transparência. Os elementos públicos da XVI e da XVII são republicados com a EpT como fonte, com regras próprias (ver Fontes e licença), mas as páginas dos deputados ainda não mostram essas declarações.
 
 O prazo legal: a Lei n.º 52/2019, art. 13.º, n.º 1, fixa um prazo de 60 dias, a contar do início de funções, para entregar a declaração. Só mostramos este prazo para mandatos a que a lei se aplica, ou seja, a partir da XIV Legislatura.
 
@@ -130,7 +135,7 @@ Distinguimos quem foi eleito de quem esteve em funções.
 
 No topo da lista de deputados, "230 em exercício" é o número de deputados com lugar na data dos dados. O segundo número conta todas as pessoas que tiveram lugar em algum momento da legislatura, substitutos incluídos, por isso é maior do que os 230 lugares. A página inicial mostra os mesmos dois números e um terceiro: as pessoas nas listas da legislatura, que inclui quem foi eleito e suspendeu o mandato antes de tomar lugar. É o número de deputados que a lista mostra quando se escolhe a legislatura.
 
-Nas páginas das coligações, o número principal são os deputados eleitos pelas listas da coligação, como no resultado das eleições. Até à VI Legislatura vêm das listas de eleitos publicadas; a partir da VII, dos mandatos que começam no primeiro dia da legislatura, incluindo quem suspendeu o mandato ou renunciou logo nesse dia. Um nome da lista que não conseguimos ligar a um deputado conta na mesma, sem página. Por baixo mostramos quantos deputados dos partidos da coligação, nos círculos onde a lista elegeu, estavam em funções no último dia da legislatura (ou na data dos dados, se a legislatura está em curso). A diferença vem de substituições e de mudanças de grupo.
+Nas páginas das coligações, o número principal são os deputados eleitos pelas listas da coligação, como no resultado das eleições. Os lugares de cada lista por círculo vêm dos resultados eleitorais da CNE e da SGMAI. Até à VI Legislatura vêm das listas de eleitos publicadas; a partir da VII, dos mandatos que começam no primeiro dia da legislatura, incluindo quem suspendeu o mandato ou renunciou logo nesse dia. Um nome da lista que não conseguimos ligar a um deputado conta na mesma, sem página. Por baixo mostramos quantos deputados dos partidos da coligação, nos círculos onde a lista elegeu, estavam em funções no último dia da legislatura (ou na data dos dados, se a legislatura está em curso). A diferença vem de substituições e de mudanças de grupo.
 
 ## I Legislatura: I-A e I-B
 
@@ -148,7 +153,7 @@ São lacunas na fonte. Não as corrigimos à mão.
 
 - **Presenças:** não há listas de presenças antes da VI Legislatura, além de uma reunião da V.
 - **Intervenções:** sem ficheiro para a Constituinte, a I e a III; lacunas grandes na II, IV, VII, XII e XIV; a legislatura em curso tem só parte das intervenções.
-- **Declarações de interesses:** só da XI à XV nos dados abertos da AR. A XVI e a XVII estão na Entidade para a Transparência e aguardam autorização de reutilização.
+- **Declarações de interesses:** só da XI à XV nos dados abertos da AR. A XVI e a XVII estão na Entidade para a Transparência. Os elementos públicos são republicados com regras próprias, mas as páginas dos deputados ainda não os mostram.
 - **Votações:** há votações não unânimes sem o sentido de voto de cada grupo. Não existe votação nominal, deputado a deputado.
 - **Biografias:** a AR só publica registo biográfico de parte dos deputados das legislaturas anteriores. A idade e a profissão só contam para quem tem registo.
 - **Perguntas escritas ao Governo:** os ficheiros começam na VI Legislatura.
