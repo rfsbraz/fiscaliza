@@ -164,6 +164,23 @@ def test_robots_txt_allows_all_and_points_to_the_sitemap():
     assert not (public / "sitemap.xml").exists()
 
 
+def test_llms_txt_follows_llmstxt_org_and_lists_real_routes():
+    text = (FRONTEND / "public" / "llms.txt").read_text()
+    lines = text.splitlines()
+    assert lines[0] == "# Fiscaliza"
+    assert lines[2].startswith("> ")
+    assert "<" not in text and "\u2014" not in text
+    sections = [line for line in lines if line.startswith("## ")]
+    assert sections[-1] == "## Optional"
+    urls = re.findall(r"\]\((https://[^)\s]+)\)", text)
+    site = {u.removeprefix("https://fiscaliza.pt") for u in urls if u.startswith("https://fiscaliza.pt")}
+    # Every site link is the home page, a route with a page of its own, or a file the deploy writes.
+    assert site <= {"/", "/sitemap.xml", *pages.STATIC_ROUTES}
+    # Every route with a page of its own is listed.
+    assert set(pages.STATIC_ROUTES) <= site
+    assert len(urls) == len(set(urls))
+
+
 def test_app_has_a_not_found_route_that_is_not_indexed():
     app = (FRONTEND / "src" / "App.jsx").read_text()
     assert '<Route path="*" element={<NotFound />} />' in app
