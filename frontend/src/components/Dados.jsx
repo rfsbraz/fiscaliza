@@ -142,8 +142,9 @@ export const DadosView = ({ dados }) => {
       </h1>
       <p style={{ ...p, fontSize: '1.0625rem', maxWidth: '46rem', marginBottom: '1.75rem' }}>
         Todos os números do Fiscaliza saem destes ficheiros. São os dados abertos da Assembleia da
-        República, tratados pelo parlamento-aberto e publicados numa release com cada atualização.
-        Pode descarregá-los para verificar as contas ou reutilizá-los.
+        República, mais os resultados eleitorais da CNE e da SGMAI, tratados pelo parlamento-aberto
+        e publicados numa release com cada atualização. Pode descarregá-los para verificar as contas
+        ou reutilizá-los.
       </p>
 
       <div className="dados-top" style={{ marginBottom: '2rem' }}>
@@ -235,11 +236,10 @@ export const DadosView = ({ dados }) => {
           ))}
           {title === EPT_GROUP && (
             <p style={{ ...p, fontSize: '0.8125rem', color: colors.textMuted, margin: '0.5rem 0 0 0' }}>
-              Os elementos públicos do registo de interesses dos Deputados da XVI e da XVII são
-              republicados com indicação da Entidade para a Transparência (EpT) como fonte, ao abrigo
-              da Lei n.º 52/2019, art. 15.º, n.º 1, e da Lei n.º 26/2016 (LADA), art. 21.º, n.º 1.
-              Fica excluído apenas o NIF dos titulares. Estes dois conjuntos têm regras próprias,
-              descritas no ponto 3 da LICENSE-DATA.
+              Nesta release, estes conjuntos só têm a XI à XV Legislatura, com dados da AR. O registo
+              de interesses da XVI e da XVII, da Entidade para a Transparência (EpT), ainda não está
+              publicado. Quando for, terá a EpT como fonte e regras próprias, descritas no ponto 3 da
+              LICENSE-DATA. A licença da release marca estes conjuntos como fora da CC BY 4.0.
             </p>
           )}
         </section>

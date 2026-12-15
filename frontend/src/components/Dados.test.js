@@ -67,13 +67,23 @@ test('sets outside the CC BY 4.0 carry the badge and the EpT note', () => {
   assert.match(interests, /Fora da CC BY 4.0/);
   assert.ok(!html.match(/data-set="deputies".*?<\/code>/s)[0].includes('Fora da CC BY'));
   assert.match(text(html), /2 dos 3 conjuntos estão sob a CC BY 4.0/);
+  // #294: the pinned release has the AR register for XI to XV only; the EpT data is not published.
   const note = text(html);
-  assert.ok(note.includes('com indicação da Entidade para a Transparência (EpT) como fonte'));
-  assert.ok(note.includes('Lei n.º 52/2019, art. 15.º, n.º 1, e da Lei n.º 26/2016 (LADA), art. 21.º, n.º 1'));
-  assert.ok(note.includes('Fica excluído apenas o NIF dos titulares.'));
+  assert.ok(note.includes('só têm a XI à XV Legislatura, com dados da AR'));
+  assert.ok(note.includes('da Entidade para a Transparência (EpT), ainda não está publicado'));
+  assert.ok(note.includes('ponto 3 da LICENSE-DATA'));
+  assert.ok(!note.includes('são republicados com indicação da Entidade'));
+  assert.ok(!note.includes('Fica excluído apenas o NIF dos titulares.'));
+  assert.ok(!note.includes('Lei n.º 52/2019'));
   assert.ok(!note.includes('rendimentos e património'));
   assert.ok(!note.includes('filiações associativas'));
   assert.ok(!note.includes('não entram nos ficheiros publicados'));
+});
+
+test('the intro names the election sources as well as the AR', () => {
+  const t = text(render(dados(true)));
+  assert.ok(t.includes('dados abertos da Assembleia da República, mais os resultados eleitorais da CNE e da SGMAI'));
+  assert.ok(!t.includes('São os dados abertos da Assembleia da República, tratados'));
 });
 
 test('groups follow the page order, and a set the page does not know goes last', () => {
