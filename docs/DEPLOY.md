@@ -262,7 +262,9 @@ um sitemap, o passo escreve `sitemap-1.xml`, `sitemap-2.xml` e assim por diante,
 passa a ser o índice desses ficheiros. Um ficheiro acima de 50 MB faz o deploy parar.
 
 O `/robots.txt` é um ficheiro real de `frontend/public`: permite tudo e indica
-`https://fiscaliza.pt/sitemap.xml`.
+`https://fiscaliza.pt/sitemap.xml`. O `/llms.txt` também é um ficheiro real de `frontend/public`, no formato de
+[llmstxt.org](https://llmstxt.org): descreve o site, as páginas e as fontes dos dados. Ao acrescentar
+uma página com rota própria a `STATIC_ROUTES`, junte-a ao ficheiro; um teste falha se faltar.
 
 Um ficheiro de dados que não existe em `/api` também responde 404. O frontend trata tudo o que não
 é JSON como não encontrado.

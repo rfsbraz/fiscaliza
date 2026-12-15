@@ -1,0 +1,28 @@
+# Fiscaliza
+
+> Site com a atividade da Assembleia da República (AR) a partir dos dados abertos: deputados, partidos e coligações, votações, presenças, iniciativas, perguntas escritas ao Governo e agenda. Todos os números vêm dos dados abertos da AR, tratados pelo parlamento-aberto. O site é em português de Portugal.
+
+English summary: Fiscaliza (fiscaliza.pt) shows the activity of the Portuguese parliament (Assembleia da República) from its open data: members, parties and coalitions, votes, attendance, initiatives, written questions to the Government and the agenda. It is a static site in Portuguese. Every number comes from the parliament's open data, processed by the parlamento-aberto project. No other sources are used and no data is added by hand.
+
+O Fiscaliza é um site estático: nenhum servidor responde a pedidos em tempo real. Cada deputado, partido e coligação tem a sua página, em `/deputados/{id}`, `/partidos/{sigla}` e `/coligacoes/{id}`. A lista completa de páginas está no [sitemap](https://fiscaliza.pt/sitemap.xml).
+
+## Páginas
+
+- [Início](https://fiscaliza.pt/): painel com totais, distribuição dos deputados por partido e por círculo e a legislatura atual.
+- [Deputados](https://fiscaliza.pt/deputados): os deputados da AR desde 1975, com mandatos, votações, presenças, intervenções e registo de interesses.
+- [Partidos e coligações](https://fiscaliza.pt/partidos): os partidos e as coligações com deputados na AR, com os seus deputados e votações.
+- [Agenda](https://fiscaliza.pt/agenda): as votações mais recentes e a atividade da AR.
+- [Perguntas ao Governo](https://fiscaliza.pt/perguntas): as perguntas escritas dos deputados ao Governo, com as respostas e o tempo de resposta por legislatura.
+
+## Dados e fontes
+
+- [Metodologia e fontes](https://fiscaliza.pt/metodologia): de onde vêm os dados, como se calcula cada número, as licenças e as lacunas conhecidas da fonte.
+- [Descarregar dados](https://fiscaliza.pt/dados): os dados do Fiscaliza em Parquet e CSV, com o manifest.json e a licença, na release do parlamento-aberto.
+- [parlamento-aberto](https://github.com/rfsbraz/parlamento-aberto): repositório público que descarrega os ficheiros de dados abertos da AR, os normaliza e publica em cada release as tabelas que o Fiscaliza usa. Dados sob CC BY 4.0 na parte que é trabalho do repositório; os dados da AR contidos mantêm os termos da AR.
+
+Fonte a citar: Assembleia da República, dados abertos, com a data de atualização indicada em cada página do site.
+
+## Optional
+
+- [Privacidade](https://fiscaliza.pt/privacidade): o que é contado e a quem é enviado.
+- [Código-fonte](https://github.com/rfsbraz/fiscaliza): repositório do site, sob AGPL-3.0-or-later.
