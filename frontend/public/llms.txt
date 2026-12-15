@@ -1,8 +1,8 @@
 # Fiscaliza
 
-> Site com a atividade da Assembleia da República (AR) a partir dos dados abertos: deputados, partidos e coligações, votações, presenças, iniciativas, perguntas escritas ao Governo e agenda. Todos os números vêm dos dados abertos da AR, tratados pelo parlamento-aberto. O site é em português de Portugal.
+> Site com a atividade da Assembleia da República (AR) a partir dos dados abertos: deputados, partidos e coligações, votações, presenças, iniciativas, perguntas escritas ao Governo e agenda. Os números vêm dos dados abertos da AR, tratados pelo parlamento-aberto, e dos resultados eleitorais da CNE e da SGMAI. O site é em português de Portugal.
 
-English summary: Fiscaliza (fiscaliza.pt) shows the activity of the Portuguese parliament (Assembleia da República) from its open data: members, parties and coalitions, votes, attendance, initiatives, written questions to the Government and the agenda. It is a static site in Portuguese. Every number comes from the parliament's open data, processed by the parlamento-aberto project. No other sources are used and no data is added by hand.
+English summary: Fiscaliza (fiscaliza.pt) shows the activity of the Portuguese parliament (Assembleia da República) from its open data: members, parties and coalitions, votes, attendance, initiatives, written questions to the Government and the agenda. It is a static site in Portuguese. The numbers come from the parliament's open data, processed by the parlamento-aberto project, plus election results from the CNE and SGMAI (the election authorities). Data is not added by hand.
 
 O Fiscaliza é um site estático: nenhum servidor responde a pedidos em tempo real. Cada deputado, partido e coligação tem a sua página, em `/deputados/{id}`, `/partidos/{sigla}` e `/coligacoes/{id}`. A lista completa de páginas está no [sitemap](https://fiscaliza.pt/sitemap.xml).
 
@@ -17,10 +17,9 @@ O Fiscaliza é um site estático: nenhum servidor responde a pedidos em tempo re
 ## Dados e fontes
 
 - [Metodologia e fontes](https://fiscaliza.pt/metodologia): de onde vêm os dados, como se calcula cada número, as licenças e as lacunas conhecidas da fonte.
-- [Descarregar dados](https://fiscaliza.pt/dados): os dados do Fiscaliza em Parquet e CSV, com o manifest.json e a licença, na release do parlamento-aberto.
-- [parlamento-aberto](https://github.com/rfsbraz/parlamento-aberto): repositório público que descarrega os ficheiros de dados abertos da AR, os normaliza e publica em cada release as tabelas que o Fiscaliza usa. Dados sob CC BY 4.0 na parte que é trabalho do repositório; os dados da AR contidos mantêm os termos da AR.
-
-Fonte a citar: Assembleia da República, dados abertos, com a data de atualização indicada em cada página do site.
+- [Descarregar dados](https://fiscaliza.pt/dados): os dados do Fiscaliza em Parquet e CSV, com o manifest.json e a licença, na release do parlamento-aberto. Os conjuntos do registo de interesses dos deputados da XVI e da XVII vêm da Entidade para a Transparência (EpT) e têm regras próprias.
+- [parlamento-aberto](https://github.com/rfsbraz/parlamento-aberto): repositório público que descarrega os ficheiros de dados abertos da AR, os normaliza e publica em cada release as tabelas que o Fiscaliza usa.
+- [Licença dos dados](https://github.com/rfsbraz/parlamento-aberto/blob/main/LICENSE-DATA): cada tipo de dados tem regras próprias. Os dados da AR são reutilizados nos termos da AR, com a fonte e a data de atualização. As tabelas construídas pelo parlamento-aberto estão sob CC BY 4.0 na parte que é trabalho do repositório. Os dados da EpT ficam fora da CC BY e pedem a EpT como fonte. Os lugares por lista e círculo vêm da CNE e da SGMAI.
 
 ## Optional
 
