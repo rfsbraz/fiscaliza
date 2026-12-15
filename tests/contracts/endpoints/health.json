@@ -12,19 +12,19 @@
       "path": "data.source_updated",
       "type": "scalar",
       "nullable": true,
-      "read_at": "frontend/src/components/DataAttribution.jsx:24"
+      "read_at": "frontend/src/components/DataAttribution.jsx:25"
     },
     {
       "path": "data.tag",
       "type": "scalar",
       "nullable": true,
-      "read_at": "frontend/src/components/DataAttribution.jsx:25"
+      "read_at": "frontend/src/components/DataAttribution.jsx:26"
     },
     {
       "path": "data.publicado",
       "type": "boolean",
       "nullable": true,
-      "read_at": "frontend/src/components/DataAttribution.jsx:26"
+      "read_at": "frontend/src/components/DataAttribution.jsx:27"
     }
   ],
   "dropped": []

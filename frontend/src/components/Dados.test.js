@@ -37,6 +37,9 @@ const dados = (published) => ({
   total_parquet: 7_200_000,
   total_csv: 9_300_000,
 });
+const ELECTION = 'Para os lugares por lista e círculo: Fonte: CNE (1979 a 2005) e SGMAI (2009 a 2025), resultados das eleições para a Assembleia da República.';
+const ELECTED = 'Para os deputados eleitos de 1979 a 1991: Fonte: CNE, relação dos deputados eleitos publicada no Diário da República.';
+
 const render = (d) => renderToStaticMarkup(React.createElement(DadosView, { dados: d }));
 const text = (html) => html.replace(/<style>.*?<\/style>/s, '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
 
@@ -106,4 +109,11 @@ test('sizes read like the release page', () => {
   assert.equal(fileSize(400), '1 kB');
   assert.equal(fileSize(12_345_678), '12,3 MB');
   assert.equal(fileSize(null), '');
+});
+
+test('the licence box credits the CNE, SGMAI and the Diário da República as the methodology does (#296)', () => {
+  const t = text(render(dados(true)));
+  assert.ok(t.includes(ELECTION));
+  assert.ok(t.includes(ELECTED));
+  assert.ok(t.includes('Fonte: Assembleia da República, dados abertos, atualizados a 22/10/2026.'));
 });

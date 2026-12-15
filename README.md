@@ -78,4 +78,4 @@ Código: [AGPL-3.0-or-later](LICENSE). Pode usar, alterar e distribuir este soft
 
 O nome Fiscaliza e o logótipo não estão abrangidos pela AGPL. Quem publicar um fork tem de usar outro nome e outro logótipo.
 
-Dados: vêm dos dados abertos da Assembleia da República, reutilizados nos termos da AR, através do parlamento-aberto, cujas tabelas derivadas estão sob CC BY 4.0. Os termos completos estão no [LICENSE-DATA](https://github.com/rfsbraz/parlamento-aberto/blob/main/LICENSE-DATA) do parlamento-aberto. O rodapé do site tem a atribuição.
+Dados: vêm dos dados abertos da Assembleia da República, reutilizados nos termos da AR, através do parlamento-aberto, cujas tabelas derivadas estão sob CC BY 4.0. Os lugares por lista e círculo vêm dos resultados eleitorais da CNE (1979 a 2005) e da SGMAI (2009 a 2025), e os deputados eleitos de 1979 a 1991 das relações publicadas no Diário da República, nas cópias da CNE. Os termos completos estão no [LICENSE-DATA](https://github.com/rfsbraz/parlamento-aberto/blob/main/LICENSE-DATA) do parlamento-aberto. O rodapé do site tem a atribuição.
