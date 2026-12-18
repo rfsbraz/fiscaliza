@@ -498,7 +498,7 @@ def sentry_dsn():
 
 def test_sentry_reports_errors_only_without_personal_data():
     src = SENTRY_JS.read_text()
-    assert "sendDefaultPii: false" in src
+    assert "dataCollection: { userInfo: false, cookies: false }" in src
     for banned in (
         "browserTracingIntegration",
         "replayIntegration",

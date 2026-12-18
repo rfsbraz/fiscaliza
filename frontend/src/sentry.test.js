@@ -5,6 +5,7 @@ import assert from 'node:assert/strict';
 import { fileURLToPath } from 'node:url';
 import { createServer } from 'vite';
 import React from 'react';
+import { BrowserClient, defaultStackParser, makeFetchTransport } from '@sentry/react';
 import TestRenderer, { act } from 'react-test-renderer';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
@@ -29,11 +30,27 @@ test('with a DSN it reports errors only and no personal data', () => {
   const options = sentryOptions({ VITE_SENTRY_DSN: DSN, VITE_SENTRY_ENVIRONMENT: 'preview' });
   assert.equal(options.dsn, DSN);
   assert.equal(options.environment, 'preview');
-  assert.equal(options.sendDefaultPii, false);
+  assert.equal(options.dataCollection.userInfo, false);
+  assert.equal(options.dataCollection.cookies, false);
   for (const key of ['tracesSampleRate', 'tracesSampler', 'replaysSessionSampleRate',
     'replaysOnErrorSampleRate', 'profilesSampleRate', 'integrations']) {
     assert.ok(!(key in options), `${key} is not set`);
   }
+});
+
+// SDK 11 ignores sendDefaultPii: dataCollection fields left unset default to collecting. So check
+// what the client resolves from our options, not just the options themselves.
+test('the client collects no user info (so no IP) and no cookies, as /privacidade says', () => {
+  const client = new BrowserClient({
+    ...sentryOptions({ VITE_SENTRY_DSN: DSN }),
+    stackParser: defaultStackParser,
+    transport: makeFetchTransport,
+    integrations: [],
+  });
+  const collected = client.getDataCollectionOptions();
+  assert.equal(collected.userInfo, false);
+  assert.equal(collected.cookies, false);
+  assert.equal(client.getOptions()._metadata.sdk.settings.infer_ip, 'never');
 });
 
 test('a render error shows the pt-PT fallback with a way back home', () => {
