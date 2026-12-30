@@ -418,6 +418,10 @@ def _activity():
             "title varchar, first_event_date date, text_url varchar, author_kind varchar",
             [(*row, None) for row in initiatives],
         ),
+        "initiative_events": (
+            "legislature varchar, initiative_id bigint, phase varchar, phase_date date",
+            [],
+        ),
         "initiative_authors": (
             "legislature varchar, initiative_id bigint, author_type varchar, cadastro_id bigint, "
             "group_code varchar, name varchar",

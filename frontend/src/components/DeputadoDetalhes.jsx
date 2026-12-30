@@ -2829,7 +2829,7 @@ const DeputadoDetalhes = () => {
                               marginLeft: '1rem'
                             }}>
                               <Calendar style={{ height: '14px', width: '14px', marginRight: '0.25rem' }} />
-                              {new Date(iniciativa.data_apresentacao || iniciativa.data).toLocaleDateString('pt-PT')}
+                              {!iniciativa.data_apresentacao && 'Primeiro evento: '}{new Date(iniciativa.data_apresentacao || iniciativa.data).toLocaleDateString('pt-PT')}
                             </div>
                           </div>
 
@@ -3020,7 +3020,7 @@ const DeputadoDetalhes = () => {
                                       fontSize: '0.75rem',
                                       textTransform: 'uppercase',
                                       letterSpacing: '0.05em'
-                                    }}>Data de Apresentação:</span>
+                                    }}>{iniciativa.data_apresentacao ? 'Data de Apresentação:' : 'Data do primeiro evento:'}</span>
                                     <p style={{
                                       fontFamily: tokens.fonts.body,
                                       color: tokens.colors.textPrimary,

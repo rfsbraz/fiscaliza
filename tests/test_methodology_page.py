@@ -24,6 +24,7 @@ SECTIONS = [
     "Fontes e licença",
     "Data dos dados",
     "Presenças no Plenário",
+    "Data de apresentação das iniciativas",
     "Taxa de aprovação de iniciativas",
     "Sentido de voto",
     "Decisões do Plenário",

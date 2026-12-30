@@ -50,6 +50,10 @@ Também mostramos a taxa de todos os deputados da legislatura, calculada da mesm
 
 A AR não publica legenda para estes códigos. Os significados vêm da comparação, deputado a deputado, entre o código nos dados abertos e o rótulo na página de cada reunião em parlamento.pt, e da Resolução da AR n.º 21/2009, que aprova o regime de presenças e faltas ao Plenário.
 
+## Data de apresentação das iniciativas
+
+Na página de cada deputado, a "Data de Apresentação" é a data do primeiro evento "Entrada" da iniciativa nos dados da AR. Quando a AR não publica esse evento com data, sobretudo nas legislaturas mais antigas, a página mostra a data do primeiro evento registado, identificada como tal. A lista está ordenada pela data mostrada.
+
 ## Taxa de aprovação de iniciativas
 
 Mostramos uma taxa de aprovação para projetos de lei, projetos de resolução e projetos de deliberação, por legislatura, no deputado e no grupo parlamentar.

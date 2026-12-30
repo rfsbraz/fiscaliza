@@ -301,7 +301,7 @@ def _initiative(row):
         "aprovada": row["result"] == "Aprovado",
         "aprovada_parcialmente": row["partly_approved"],
         "data": _iso(row["first_event_date"]),
-        "data_apresentacao": _iso(row["first_event_date"]),
+        "data_apresentacao": _iso(row["entry_date"]),
         "autores": row["authors"] or [],
         "subscricao": row["signing"],
         "subscritores": row["signatories"],
