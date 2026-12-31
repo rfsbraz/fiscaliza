@@ -1144,8 +1144,14 @@ def deputy_initiatives_in(con, cadastro_ids, limit=100):
             join (select distinct legislature, initiative_id from mine) using (legislature, initiative_id)
             where a.author_type = 'deputy'
             group by a.legislature, a.initiative_id
+        ),
+        entries as (
+            select legislature, initiative_id, min(phase_date) as entry_date
+            from initiative_events
+            where phase = 'Entrada'
+            group by legislature, initiative_id
         )
-        select m.cadastro_id, i.*, o.result, coalesce(o.partly_approved, false) as partly_approved,
+        select m.cadastro_id, i.*, e.entry_date, o.result, coalesce(o.partly_approved, false) as partly_approved,
                s.authors, s.signatories, g.kind as signing,
                count(*) over (partition by m.cadastro_id, i.legislature) as total
         from initiatives i
@@ -1153,11 +1159,13 @@ def deputy_initiatives_in(con, cadastro_ids, limit=100):
         left join initiative_outcome o on o.legislature = i.legislature and o.initiative_id = i.initiative_id
         left join initiative_signing g on g.legislature = i.legislature and g.initiative_id = i.initiative_id
         left join signed s on s.legislature = i.legislature and s.initiative_id = i.initiative_id
+        left join entries e on e.legislature = i.legislature and e.initiative_id = i.initiative_id
         qualify row_number() over (
             partition by m.cadastro_id, i.legislature
-            order by i.first_event_date desc nulls last, i.initiative_id desc
+            order by coalesce(e.entry_date, i.first_event_date) desc nulls last, i.initiative_id desc
         ) <= $limit
-        order by m.cadastro_id, i.legislature, i.first_event_date desc nulls last, i.initiative_id desc
+        order by m.cadastro_id, i.legislature, coalesce(e.entry_date, i.first_event_date) desc nulls last,
+                 i.initiative_id desc
         """,
         {"cads": list(cadastro_ids), "limit": limit},
     )

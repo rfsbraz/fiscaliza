@@ -63,6 +63,9 @@ def make_release(root, tag="data-2026-10-20", seated=SEATS, extra_rows=0, schema
         "first_event_date date)"
     )
     con.execute(
+        "create table initiative_events (legislature varchar, initiative_id bigint, phase varchar, phase_date date)"
+    )
+    con.execute(
         "create table plenary_attendance (legislature varchar, meeting_id bigint, meeting_date date, "
         "is_ceremonial boolean, cadastro_id bigint, code varchar, category varchar, is_pending boolean)"
     )
@@ -84,6 +87,7 @@ def make_release(root, tag="data-2026-10-20", seated=SEATS, extra_rows=0, schema
         "electoral_circles",
         "parliamentary_groups",
         "initiative_authors",
+        "initiative_events",
         "initiative_votes",
         "votes",
         "initiatives",
@@ -197,6 +201,18 @@ def test_release_without_the_attendance_mart_is_refused(tmp_path, data_dir):
     with pytest.raises(sync.SyncError, match="plenary_attendance"):
         sync.sync(data_dir, from_dir=release)
     assert live_tag(data_dir) == "data-2026-10-19"
+
+
+def test_release_without_the_initiative_events_mart_is_refused(tmp_path, data_dir):
+    sync.sync(data_dir, from_dir=make_release(tmp_path / "a", tag="data-2026-10-19"))
+    release = make_release(tmp_path / "b")
+    path = release / "manifest.json"
+    manifest = json.loads(path.read_text())
+    manifest["marts"].pop("initiative_events", None)
+    path.write_text(json.dumps(manifest))
+    with pytest.raises(sync.SyncError, match="manifest.json lists no initiative_events; the site needs it"):
+        sync.sync(data_dir, from_dir=release)
+    _assert_previous_still_live(data_dir)
 
 
 def test_attendance_mart_is_loaded(tmp_path, data_dir):

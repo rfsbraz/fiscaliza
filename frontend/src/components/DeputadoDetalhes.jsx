@@ -2819,7 +2819,7 @@ const DeputadoDetalhes = () => {
                                 </span>
                               )}
                             </div>
-                            <div style={{
+                            {(iniciativa.data_apresentacao || iniciativa.data) && (<div style={{
                               fontFamily: tokens.fonts.mono,
                               fontSize: '0.75rem',
                               color: tokens.colors.textMuted,
@@ -2829,8 +2829,8 @@ const DeputadoDetalhes = () => {
                               marginLeft: '1rem'
                             }}>
                               <Calendar style={{ height: '14px', width: '14px', marginRight: '0.25rem' }} />
-                              {new Date(iniciativa.data_apresentacao || iniciativa.data).toLocaleDateString('pt-PT')}
-                            </div>
+                              {!iniciativa.data_apresentacao && 'Primeiro evento: '}{new Date(iniciativa.data_apresentacao || iniciativa.data).toLocaleDateString('pt-PT')}
+                            </div>)}
                           </div>
 
                           {/* Title */}
@@ -3012,7 +3012,7 @@ const DeputadoDetalhes = () => {
                                     </p>
                                   </div>
 
-                                  <div>
+                                  {(iniciativa.data_apresentacao || iniciativa.data) && (<div>
                                     <span style={{
                                       fontFamily: tokens.fonts.body,
                                       fontWeight: '600',
@@ -3020,7 +3020,7 @@ const DeputadoDetalhes = () => {
                                       fontSize: '0.75rem',
                                       textTransform: 'uppercase',
                                       letterSpacing: '0.05em'
-                                    }}>Data de Apresentação:</span>
+                                    }}>{iniciativa.data_apresentacao ? 'Data de Apresentação:' : 'Data do primeiro evento:'}</span>
                                     <p style={{
                                       fontFamily: tokens.fonts.body,
                                       color: tokens.colors.textPrimary,
@@ -3033,7 +3033,7 @@ const DeputadoDetalhes = () => {
                                         day: 'numeric'
                                       })}
                                     </p>
-                                  </div>
+                                  </div>)}
 
                                   {iniciativa.estado && (
                                     <div>
