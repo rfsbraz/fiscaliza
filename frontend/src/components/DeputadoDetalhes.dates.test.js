@@ -94,6 +94,7 @@ const initiative = (id, data, data_apresentacao) => ({
 BUNDLE.atividades.XVII.iniciativas = [
   initiative(1, '2009-04-01', '2009-04-29'),
   initiative(2, '1976-10-02', null),
+  initiative(3, null, null),
 ];
 
 test('the initiative date is the presentation date or a labelled first event date', async () => {
@@ -116,7 +117,7 @@ test('the initiative date is the presentation date or a labelled first event dat
   const details = renderer.root.findAll(
     (n) => n.type === 'button' && n.findAll((c) => c.children.includes('Ver detalhes')).length > 0,
   );
-  assert.equal(details.length, 2);
+  assert.equal(details.length, 3);
   for (const button of details) {
     await act(async () => button.props.onClick());
   }
@@ -126,5 +127,9 @@ test('the initiative date is the presentation date or a labelled first event dat
   assert.match(page, /Data de Apresentação:\s+.*29 de abril de 2009/);
   assert.match(page, /Primeiro evento:\s+02\/10\/1976/);
   assert.match(page, /Data do primeiro evento:\s+.*2 de outubro de 1976/);
+  assert.equal(page.match(/Primeiro evento:/g)?.length, 1);
+  assert.equal(page.match(/Data do primeiro evento:/g)?.length, 1);
+  assert.equal(page.match(/Data de Apresentação:/g)?.length, 1);
+  assert.doesNotMatch(page, /1970|Invalid Date/);
   await act(async () => renderer.unmount());
 });

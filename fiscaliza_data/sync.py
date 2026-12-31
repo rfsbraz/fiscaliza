@@ -48,7 +48,7 @@ VIEWS_SQL = Path(__file__).with_name("views.sql")
 _TAG = re.compile(r"^[A-Za-z0-9._-]+$")
 _MART = re.compile(r"^[a-z][a-z0-9_]*$")
 # Marts the site reads that older releases may not have (plenary attendance, schema 1.2.0).
-REQUIRED_MARTS = ("plenary_attendance",)
+REQUIRED_MARTS = ("plenary_attendance", "initiative_events")
 
 
 class SyncError(Exception):
